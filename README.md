@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I’m Yohanna!
 
-<!--
-**yohanna-banana/yohanna-banana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Cyber Security Graduate & Student**  
+🔒 Passionate about all things security, with a growing interest in software and web development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Top Skills & Tools
+
+- **Cyber Security:** Metasploit, Kali Linux, ethical hacking
+- **Programming:** JavaScript, Python, Bash scripting, Lua
+- **Web Development:** HTML, CSS, Express.js
+
+---
+
+## 🚀 Featured Project
+
+### [Crypto Website](https://github.com/yohanna-banana/cryptoWebsite)
+A work-in-progress platform focused on cryptocurrency information and trends.
+
+---
+
+## 🌱 What I’m Working On
+
+- Building a **cryptocurrency website**
+- Creating a **meal planning website/app**
+
+---
+
+## SOCIALS
+- LinkedIn: https://www.linkedin.com/in/yohan-rich-418aa3363/
+---
+
+Thanks for stopping by! 😊
